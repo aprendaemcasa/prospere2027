@@ -22,6 +22,22 @@
         details summary::-webkit-details-marker { display: none; }
         details[open] .seta { transform: rotate(180deg); }
         #cta-fixo { transition: transform .3s ease; }
+
+        /* Correção responsiva do preço: impede quebra/corte em telas pequenas */
+        #preco-atual {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: clamp(2rem, 9vw, 3rem);
+            line-height: 1.05;
+            letter-spacing: -0.045em;
+            font-variant-numeric: tabular-nums;
+        }
+        #preco-rotulo { white-space: nowrap; }
+        @media (max-width: 380px) {
+            #preco-atual { font-size: clamp(1.8rem, 8.5vw, 2.25rem); }
+            #preco-rotulo { font-size: .95rem; }
+        }
+
     </style>
 
     <!-- META PIXEL: cole aqui o código base do seu pixel (o script fbq) -->
@@ -364,9 +380,9 @@
 
         // ===== CONFIGURE AQUI =====
         // Link do checkout com o desconto (R$ 9,90)
-        const CHECKOUT_DESCONTO = "https://seu-checkout-r27-aqui.com";
+        const CHECKOUT_DESCONTO = "https://pay.cakto.com.br/nhz3muo_1435899";
         // Link do checkout com o valor cheio (R$ 59,90), usado depois que o tempo acaba
-        const CHECKOUT_CHEIO = "https://seu-checkout-r97-aqui.com";
+        const CHECKOUT_CHEIO = "https://pay.cakto.com.br/nhz3muo_1435899";
         // Duração do desconto em minutos
         const MINUTOS_DESCONTO = 10;
         // ==========================
