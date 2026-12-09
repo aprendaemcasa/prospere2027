@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciclo de Prosperidade 2027 | A Sua Virada Espiritual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Cinzel', serif; }
+        .gold-gradient {
+            background: linear-gradient(135deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+        }
+        .text-gold {
+            background: linear-gradient(to right, #BF953F, #AA771C);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header / Top Bar -->
+    <div id="barra-timer" class="sticky top-0 z-50 bg-slate-900 text-white text-center py-2 px-3 shadow-lg">
+        <div class="text-[11px] font-semibold uppercase tracking-widest text-amber-300">
+            ✨ Oportunidade Espiritual de Natal: Prepare-se para 2027 ✨
+        </div>
+        <div id="timer-ativo" class="flex items-center justify-center gap-2 text-sm font-bold mt-1">
+            <i data-lucide="timer" class="w-4 h-4 text-amber-400"></i>
+            <span>Seu desconto termina em</span>
+            <span id="cronometro" class="font-mono text-lg bg-amber-400 text-slate-900 px-2 rounded">10:00</span>
+        </div>
+        <div id="timer-encerrado" class="hidden text-sm font-bold mt-1 text-red-300">
+            O desconto encerrou. O kit voltou ao valor de R$ 97,00.
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative py-16 px-4 text-center bg-white overflow-hidden">
+        <div class="max-w-4xl mx-auto relative z-10">
+            <span class="inline-block px-4 py-1 rounded-full bg-amber-100 text-amber-700 text-sm font-bold mb-6 uppercase tracking-wide">
+                Abertura de Caminhos Espirituais
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6 text-slate-900">
+                Não Entre em 2027 com as <span class="text-gold">Portas Fechadas</span> e a Vida Travada
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-10 leading-relaxed max-w-2xl mx-auto">
+                Você sente que lutou o ano inteiro, mas a prosperidade parece fugir de você? Descubra o Ciclo de Orações para limpar os bloqueios e atrair a abundância que você merece.
+            </p>
+            
+            <a href="#oferta" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white gold-gradient rounded-full shadow-xl hover:scale-105 transition-transform duration-300 group">
+                QUERO MINHA VIRADA ESPIRITUAL
+                <i data-lucide="arrow-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+            
+            <div class="mt-8 flex items-center justify-center gap-2 text-sm text-slate-500">
+                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                Acesso imediato e seguro via e-mail
+            </div>
+        </div>
+        <!-- Decorative elements -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-amber-100 rounded-full blur-3xl opacity-30 -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-blue-100 rounded-full blur-3xl opacity-30 translate-x-1/2 translate-y-1/2"></div>
+    </section>
+
+    <!-- Pain Section -->
+    <section class="py-20 px-4 bg-slate-100">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-slate-900">Você se identifica com alguma dessas situações?</h2>
+            
+            <div class="space-y-6">
+                <div class="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border-l-4 border-red-400">
+                    <i data-lucide="frown" class="w-6 h-6 text-red-500 shrink-0 mt-1"></i>
+                    <p class="text-slate-700">Sente que o dinheiro some das mãos assim que você recebe, não importa o quanto trabalhe.</p>
+                </div>
+                <div class="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border-l-4 border-red-400">
+                    <i data-lucide="frown" class="w-6 h-6 text-red-500 shrink-0 mt-1"></i>
+                    <p class="text-slate-700">Brigas constantes em casa e um clima de tensão que afasta as pessoas que você ama.</p>
+                </div>
+                <div class="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border-l-4 border-red-400">
+                    <i data-lucide="frown" class="w-6 h-6 text-red-500 shrink-0 mt-1"></i>
+                    <p class="text-slate-700">Uma sensação profunda de que a sua vida está "travada" e que nada flui, apesar dos seus esforços.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-xl font-semibold text-slate-800 italic">
+                    "O Natal é a época do renascimento, mas para que 2027 seja diferente, você precisa de uma preparação espiritual profunda."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-slate-900">Apresentamos o <span class="text-gold">Kit de Prosperidade e Blindagem 2027</span></h2>
+            <p class="text-lg text-slate-600 mb-16 max-w-2xl mx-auto">
+                Um guia completo de fé e oração desenhado para limpar as energias negativas do ano que passou e abrir os caminhos para a abundância no ano que chega.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200 hover:border-amber-300 transition-colors group">
+                    <div class="w-16 h-16 gold-gradient rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:rotate-6 transition-transform">
+                        <i data-lucide="book-open" class="text-white w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Ciclo de 21 Dias de Oração</h3>
+                    <p class="text-slate-600">Um cronograma diário do Natal até Janeiro para reprogramar sua mente e espírito para a prosperidade.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200 hover:border-amber-300 transition-colors group">
+                    <div class="w-16 h-16 gold-gradient rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:rotate-6 transition-transform">
+                        <i data-lucide="mic" class="text-white w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Áudios de Ativação</h3>
+                    <p class="text-slate-600">Orações guiadas para ouvir ao acordar, focadas em atrair abundância e paz interior.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-8 rounded-3xl bg-slate-50 border border-slate-200 hover:border-amber-300 transition-colors group">
+                    <div class="w-16 h-16 gold-gradient rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:rotate-6 transition-transform">
+                        <i data-lucide="house" class="text-white w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Guia de Limpeza do Lar</h3>
+                    <p class="text-slate-600">Passo a passo para preparar sua casa e ambiente para receber as bênçãos de 2027.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="oferta" class="py-20 px-4 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-xl mx-auto relative z-10 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">Garanta sua Bênção Agora</h2>
+            
+            <div class="bg-white text-slate-900 p-8 rounded-3xl shadow-2xl border-4 border-amber-400 relative">
+                <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-amber-400 text-slate-900 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-tighter">
+                    Oferta Especial de Natal
+                </div>
+                
+                <p id="preco-de" class="text-slate-500 line-through text-lg mb-2">De R$ 97,00</p>
+                <div class="flex items-center justify-center gap-2 mb-6">
+                    <span id="preco-rotulo" class="text-2xl font-bold">Por apenas</span>
+                    <span id="preco-atual" class="text-5xl font-black text-slate-900">R$ 27,00</span>
+                </div>
+                
+                <p class="text-slate-600 mb-8 text-sm">
+                    Um valor simbólico, como uma oferta de fé, para que todos possam ter acesso a essa virada.
+                </p>
+
+                <button onclick="handlePurchase()" class="w-full py-5 text-xl font-bold text-white gold-gradient rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300 uppercase tracking-wide">
+                    QUERO MEU KIT AGORA
+                </button>
+                
+                <div class="mt-6 flex items-center justify-center gap-4 text-xs text-slate-400">
+                    <span class="flex items-center gap-1"><i data-lucide="lock" class="w-3 h-3"></i> Pagamento Seguro</span>
+                    <span class="flex items-center gap-1"><i data-lucide="zap" class="w-3 h-3"></i> Entrega Imediata</span>
+                </div>
+            </div>
+            
+            <p class="mt-10 text-slate-400 text-sm">
+                Atenção: Esta oferta é válida apenas até a véspera de Natal. Após isso, o valor retornará ao original.
+            </p>
+        </div>
+        <!-- Background glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-amber-500/10 blur-[120px] rounded-full"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 text-center text-slate-500 text-xs">
+        <p class="mb-4">&copy; 2026 Ciclo de Prosperidade. Todos os direitos reservados.</p>
+        <div class="flex justify-center gap-4">
+            <a href="#" class="hover:underline">Termos de Uso</a>
+            <a href="#" class="hover:underline">Política de Privacidade</a>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // ===== CONFIGURE AQUI =====
+        // Link do checkout com o desconto (R$ 27,00)
+        const CHECKOUT_DESCONTO = "https://seu-checkout-r27-aqui.com";
+        // Link do checkout com o valor cheio (R$ 97,00), usado depois que o tempo acaba
+        const CHECKOUT_CHEIO = "https://seu-checkout-r97-aqui.com";
+        // Duração do desconto em minutos
+        const MINUTOS_DESCONTO = 10;
+        // ==========================
+
+        const CHAVE = "ciclo2027_inicio_desconto";
+        const DURACAO_MS = MINUTOS_DESCONTO * 60 * 1000;
+        let descontoAtivo = true;
+
+        // Guarda o horário da primeira visita para o tempo não reiniciar ao recarregar a página
+        function obterInicio() {
+            let inicio = null;
+            try { inicio = parseInt(localStorage.getItem(CHAVE), 10); } catch (e) {}
+            if (!inicio || isNaN(inicio)) {
+                inicio = Date.now();
+                try { localStorage.setItem(CHAVE, String(inicio)); } catch (e) {}
+            }
+            return inicio;
+        }
+
+        function encerrarDesconto() {
+            descontoAtivo = false;
+            document.getElementById("timer-ativo").classList.add("hidden");
+            document.getElementById("timer-encerrado").classList.remove("hidden");
+            document.getElementById("preco-de").classList.add("hidden");
+            document.getElementById("preco-rotulo").textContent = "Valor";
+            document.getElementById("preco-atual").textContent = "R$ 97,00";
+        }
+
+        const inicio = obterInicio();
+        const elCronometro = document.getElementById("cronometro");
+
+        function atualizarCronometro() {
+            const restante = DURACAO_MS - (Date.now() - inicio);
+            if (restante <= 0) {
+                elCronometro.textContent = "00:00";
+                encerrarDesconto();
+                clearInterval(intervalo);
+                return;
+            }
+            const min = Math.floor(restante / 60000);
+            const seg = Math.floor((restante % 60000) / 1000);
+            elCronometro.textContent = String(min).padStart(2, "0") + ":" + String(seg).padStart(2, "0");
+        }
+
+        const intervalo = setInterval(atualizarCronometro, 1000);
+        atualizarCronometro();
+
+        function handlePurchase() {
+            window.location.href = descontoAtivo ? CHECKOUT_DESCONTO : CHECKOUT_CHEIO;
+        }
+    </script>
+</body>
+</html>
