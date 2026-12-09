@@ -36,7 +36,7 @@
         </div>
         <div id="timer-ativo" class="flex items-center justify-center gap-2 text-sm font-bold mt-1">
             <i data-lucide="timer" class="w-4 h-4 text-amber-400"></i>
-            <span>Seu desconto termina em</span>
+            <span>A contagem reinicia em</span>
             <span class="cronometro font-mono text-lg bg-amber-400 text-slate-900 px-2 rounded">10:00</span>
         </div>
         <div id="timer-encerrado" class="hidden text-sm font-bold mt-1 text-red-300">
@@ -267,7 +267,7 @@
                 </button>
 
                 <div id="timer-oferta" class="mt-4 text-sm text-red-600 font-semibold flex items-center justify-center gap-1">
-                    <i data-lucide="timer" class="w-4 h-4"></i> O desconto acaba em <span class="cronometro font-mono">10:00</span>
+                    <i data-lucide="timer" class="w-4 h-4"></i> A contagem reinicia em <span class="cronometro font-mono">10:00</span>
                 </div>
 
                 <div class="mt-5 flex flex-wrap items-center justify-center gap-4 text-xs text-slate-400">
@@ -386,33 +386,19 @@
             return inicio;
         }
 
-        function encerrarDesconto() {
-            descontoAtivo = false;
-            document.getElementById("timer-ativo").classList.add("hidden");
-            document.getElementById("timer-encerrado").classList.remove("hidden");
-            document.getElementById("timer-oferta").classList.add("hidden");
-            document.getElementById("preco-de").classList.add("hidden");
-            document.getElementById("preco-rotulo").textContent = "Valor";
-            document.getElementById("preco-atual").textContent = "R$ 59,90";
-            document.getElementById("cta-fixo-texto").textContent = "Quero Meu Kit";
-        }
-
         const inicio = obterInicio();
         const cronometros = document.querySelectorAll(".cronometro");
 
+        // A contagem reinicia a cada 10 minutos, sem alterar o preço da oferta.
         function atualizarCronometro() {
-            const restante = DURACAO_MS - (Date.now() - inicio);
-            if (restante <= 0) {
-                cronometros.forEach(el => el.textContent = "00:00");
-                encerrarDesconto();
-                clearInterval(intervalo);
-                return;
-            }
+            const decorrido = (Date.now() - inicio) % DURACAO_MS;
+            const restante = DURACAO_MS - decorrido;
             const min = Math.floor(restante / 60000);
             const seg = Math.floor((restante % 60000) / 1000);
             const txt = String(min).padStart(2, "0") + ":" + String(seg).padStart(2, "0");
             cronometros.forEach(el => el.textContent = txt);
         }
+
         const intervalo = setInterval(atualizarCronometro, 1000);
         atualizarCronometro();
 
